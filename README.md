@@ -1,3 +1,4 @@
+
 # AI-Based Smart Navigation System
 
 A Google Maps-inspired navigation system built using Python, Streamlit, and open-source APIs.
